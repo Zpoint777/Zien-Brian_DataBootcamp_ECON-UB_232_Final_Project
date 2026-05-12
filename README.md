@@ -1,4 +1,4 @@
-# Data Bootcamp Final Project
+# Data Bootcamp Final Project executive summary
 
 # Wikipedia Attention Shocks and Stock Volatility Prediction
 
